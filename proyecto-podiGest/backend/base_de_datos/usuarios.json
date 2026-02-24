@@ -1,0 +1,113 @@
+[ {
+  "cedula" : "123465",
+  "nombre" : "Gabriel",
+  "apellido" : "Bracho",
+  "fechaNacimiento" : [ 1999, 9, 27 ],
+  "correoElectronico" : "gabrielbrachobf@gmail.com",
+  "contrasenia" : "123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "127765",
+  "nombre" : "Aaron",
+  "apellido" : "Rojas",
+  "fechaNacimiento" : [ 1999, 9, 27 ],
+  "correoElectronico" : "aaron@gmail.com",
+  "contrasenia" : "123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "127861",
+  "nombre" : "Els",
+  "apellido" : "Aguilar",
+  "fechaNacimiento" : [ 1978, 9, 27 ],
+  "correoElectronico" : "elsee@gmail.com",
+  "contrasenia" : "123",
+  "rol" : "especialista"
+}, {
+  "cedula" : "139861",
+  "nombre" : "Jesus",
+  "apellido" : "Figueroa",
+  "fechaNacimiento" : [ 1999, 9, 27 ],
+  "correoElectronico" : "jesus@gmail.com",
+  "contrasenia" : "123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "127862",
+  "nombre" : "Victoria",
+  "apellido" : "Carmona",
+  "fechaNacimiento" : [ 1999, 9, 27 ],
+  "correoElectronico" : "victoria@gmail.com",
+  "contrasenia" : "v123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "127863",
+  "nombre" : "Marylyn",
+  "apellido" : "Rojas",
+  "fechaNacimiento" : [ 1978, 9, 27 ],
+  "correoElectronico" : "Marylyn@gmail.com",
+  "contrasenia" : "123",
+  "rol" : "especialista"
+}, {
+  "cedula" : "V-1234567",
+  "nombre" : "LEITO",
+  "apellido" : "COSMICO",
+  "fechaNacimiento" : [ 2006, 11, 23 ],
+  "correoElectronico" : "123@1.com",
+  "contrasenia" : "12345",
+  "rol" : "paciente"
+}, {
+  "cedula" : "1234567",
+  "nombre" : "alicia",
+  "apellido" : "e",
+  "fechaNacimiento" : [ 2003, 1, 11 ],
+  "correoElectronico" : "alicia@gmail.com",
+  "contrasenia" : "123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "V-00000111",
+  "nombre" : "Omar",
+  "apellido" : "Cafe",
+  "fechaNacimiento" : [ 1986, 12, 22 ],
+  "correoElectronico" : "o@o.com",
+  "contrasenia" : "123456",
+  "rol" : "paciente"
+}, {
+  "cedula" : "27561556",
+  "nombre" : "Gabriel",
+  "apellido" : "Bracho",
+  "fechaNacimiento" : [ 1999, 9, 27 ],
+  "correoElectronico" : "gebracho.23@est.ucab.edu.ve",
+  "contrasenia" : "123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "10200300",
+  "nombre" : "Penelope",
+  "apellido" : "De Luque",
+  "fechaNacimiento" : [ 1980, 12, 12 ],
+  "correoElectronico" : "p@gmail.com",
+  "contrasenia" : "12345",
+  "rol" : "paciente"
+}, {
+  "cedula" : "123456789",
+  "nombre" : "Aaron",
+  "apellido" : "Rojas",
+  "fechaNacimiento" : [ 2002, 2, 22 ],
+  "correoElectronico" : "a@e",
+  "contrasenia" : "12345",
+  "rol" : "paciente"
+}, {
+  "cedula" : "123454321",
+  "nombre" : "jj",
+  "apellido" : "hershey",
+  "fechaNacimiento" : [ 1933, 1, 3 ],
+  "correoElectronico" : "pr@m",
+  "contrasenia" : "123",
+  "rol" : "paciente"
+}, {
+  "cedula" : "20110880",
+  "nombre" : "Ricardo",
+  "apellido" : "Barrios",
+  "fechaNacimiento" : [ 2000, 7, 12 ],
+  "correoElectronico" : "riarbapre@gmail.com",
+  "contrasenia" : "rrr",
+  "rol" : "paciente"
+} ]

@@ -1,0 +1,9 @@
+[ {
+  "cedula" : "20110880",
+  "nombre" : "Ricardo",
+  "apellido" : "Barrios",
+  "fechaNacimiento" : [ 2000, 7, 12 ],
+  "correoElectronico" : "riarbapre@gmail.com",
+  "contrasenia" : "rrr",
+  "rol" : "paciente"
+} ]
